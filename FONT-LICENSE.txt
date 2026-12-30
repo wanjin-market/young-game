@@ -1,3 +1,6 @@
+This game also includes small subsets of ZCOOL KuaiLe (Copyright 2018 The ZCOOL KuaiLe Project Authors)
+and M PLUS Rounded 1c (Copyright 2016 The Rounded M+ Project Authors), under the same license.
+
 Copyright 2018 The Jua Project Authors
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
