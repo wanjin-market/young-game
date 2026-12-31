@@ -1,6 +1,6 @@
 # 개인정보 처리방침 / Privacy Policy / 隐私政策 / プライバシーポリシー
 
-앱 App: **완진수산시장 · Wanjin Fish Market** (`kr.wanjin.market`)
+앱 App: **아쿠아 톡톡 · Aqua Toc Toc** (`kr.wanjin.market`)
 시행일 Effective date: 2026-12-31
 
 [한국어](#한국어) · [English](#english) · [简体中文](#简体中文) · [日本語](#日本語)
