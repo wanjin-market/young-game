@@ -25,13 +25,13 @@
 - 광고가 없고, 정보를 팔거나 광고에 쓰지 않아요.
 
 **보관과 삭제**
-계정을 지울 때까지 보관해요. 앱에서 **설정 → 내 계정 → 계정 지우기**를 누르면 서버의 기록, 순위, 내놓은 물고기와 로그인 정보가 지워져요. 이미 보낸 선물은 받는 사람의 것이라 남아요. 앱을 이미 지웠다면 구글 플레이의 이 앱 페이지에 있는 개발자 연락처로 삭제를 요청해 주세요. 앱을 지우거나 앱 데이터를 지우면 휴대폰 안의 기록도 사라져요.
+계정을 지울 때까지 보관해요. 앱에서 **설정 → 내 계정 → 계정 지우기**를 누르면 서버의 기록, 순위, 내놓은 물고기와 로그인 정보가 지워져요. 이미 보낸 선물은 받는 사람의 것이라 남아요. 앱을 이미 지웠다면 가입한 구글 메일로 aquatoctoc@gmail.com 에 삭제를 요청해 주세요. 앱을 지우거나 앱 데이터를 지우면 휴대폰 안의 기록도 사라져요.
 
 **어린이**
 만 13세 미만 어린이를 대상으로 하지 않아요. 어린이가 로그인한 것을 알게 되면 정보를 지워요.
 
 **문의**
-구글 플레이의 이 앱 페이지에 있는 개발자 연락처로 보내 주세요. 이 내용이 바뀌면 이 페이지에 알려요.
+aquatoctoc@gmail.com 으로 보내 주세요. 이 내용이 바뀌면 이 페이지에 알려요.
 
 ---
 
@@ -53,13 +53,13 @@ Your progress stays on your phone only. We do not collect your name or email. Wh
 - There are no ads. We do not sell your data or use it for advertising.
 
 **Keeping and deleting data**
-We keep your data until you delete your account. In the app, open **Settings → My account → Delete account** to erase your saved progress, ranking, listed fish and sign-in record from the server. Gifts you already sent stay with the person receiving them. If you have already removed the app, ask for deletion through the developer contact on this app's Google Play page. Uninstalling the app or clearing its data erases what is stored on your phone.
+We keep your data until you delete your account. In the app, open **Settings → My account → Delete account** to erase your saved progress, ranking, listed fish and sign-in record from the server. Gifts you already sent stay with the person receiving them. If you have already removed the app, email aquatoctoc@gmail.com from the Google address you signed in with and ask for deletion. Uninstalling the app or clearing its data erases what is stored on your phone.
 
 **Children**
 The app is not directed at children under 13. If we learn that a child has signed in, we will delete the data.
 
 **Contact**
-Use the developer contact on this app's Google Play page. Changes to this policy will be posted here.
+Email aquatoctoc@gmail.com. Changes to this policy will be posted here.
 
 ---
 
@@ -81,13 +81,13 @@ Use the developer contact on this app's Google Play page. Changes to this policy
 - 没有广告。我们不出售您的信息，也不用于广告。
 
 **保存与删除**
-信息保存到您删除账号为止。在应用中打开**设置 → 我的账号 → 删除账号**，即可删除服务器上的记录、排行、出售中的鱼和登录信息。已送出的礼物归收礼人所有，会保留。如果已卸载应用，请通过 Google Play 应用页面上的开发者联系方式申请删除。卸载应用或清除数据会删除手机中的记录。
+信息保存到您删除账号为止。在应用中打开**设置 → 我的账号 → 删除账号**，即可删除服务器上的记录、排行、出售中的鱼和登录信息。已送出的礼物归收礼人所有，会保留。如果已卸载应用，请用登录时的 Google 邮箱发信至 aquatoctoc@gmail.com 申请删除。卸载应用或清除数据会删除手机中的记录。
 
 **儿童**
 本应用不面向 13 岁以下儿童。如发现儿童登录，我们会删除其信息。
 
 **联系方式**
-请使用 Google Play 应用页面上的开发者联系方式。内容如有变更，将在本页公布。
+请发信至 aquatoctoc@gmail.com。内容如有变更，将在本页公布。
 
 ---
 
@@ -109,10 +109,10 @@ Use the developer contact on this app's Google Play page. Changes to this policy
 - 広告はありません。情報を売ったり、広告に使ったりしません。
 
 **保管と削除**
-アカウントを削除するまで保管します。アプリの**せってい → マイアカウント → アカウント削除**で、サーバーの記録、ランキング、出品中の魚、ログイン情報が消えます。すでに送ったプレゼントは受け取る人のものとして残ります。アプリをすでに削除した場合は、Google Play のアプリページにある開発者の連絡先から削除を依頼してください。アプリの削除やデータの消去で、スマホ内の記録も消えます。
+アカウントを削除するまで保管します。アプリの**せってい → マイアカウント → アカウント削除**で、サーバーの記録、ランキング、出品中の魚、ログイン情報が消えます。すでに送ったプレゼントは受け取る人のものとして残ります。アプリをすでに削除した場合は、ログインに使った Google のメールアドレスから aquatoctoc@gmail.com へ削除を依頼してください。アプリの削除やデータの消去で、スマホ内の記録も消えます。
 
 **お子さまについて**
 13 歳未満のお子さまを対象としていません。お子さまがログインしたことがわかった場合、情報を削除します。
 
 **お問い合わせ**
-Google Play のアプリページにある開発者の連絡先をご利用ください。変更があるときは、このページでお知らせします。
+aquatoctoc@gmail.com までご連絡ください。変更があるときは、このページでお知らせします。
