@@ -19,8 +19,11 @@
 | 구글 계정의 메일 주소, 이름, 프로필 사진 주소, 계정 번호 | 로그인 확인 |
 | 게임 기록(진행한 판, 돈, 물고기, 꾸미기) | 휴대폰을 바꿔도 이어서 하기 |
 | 직접 지은 수족관 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기 | 순위, 놀러 가기, 물고기 시장, 선물 |
+| 대화에 쓴 글, 관람석에 앉은 자리와 그림자 모습(여자/남자) | 모두의 대화와 관람석 |
+| 신고한 글과 신고한 사람의 계정 번호 | 나쁜 말을 확인하고 막기 |
 
 - 다른 사람에게는 수족관 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기만 보여요. 구글 이름과 메일은 보이지 않아요.
+- 대화에 쓴 글은 수족관 이름과 함께 다른 사람에게 보여요. 하루가 지난 글은 다음에 누군가 대화를 열 때 지워져요. 신고된 글은 확인이 끝날 때까지 따로 보관해요. 대화는 구글 Firebase의 싱가포르 서버를 거쳐요.
 - 게임 기록은 구글 Firebase의 서울 서버에 보관돼요. 로그인 정보는 Firebase 로그인 서비스가 처리하며 한국 밖의 구글 서버에서 처리될 수 있어요. 주고받는 내용은 암호화돼요.
 - 광고가 없고, 정보를 팔거나 광고에 쓰지 않아요.
 
@@ -47,8 +50,11 @@ Your progress stays on your phone only. We do not collect your name or email. Wh
 | Email address, name, profile picture address and account ID from your Google account | To confirm your sign-in |
 | Game progress (stages, coins, fish, decorations) | To continue on another phone |
 | The aquarium name you choose, your tank's look and value, fish you list or give | Ranking, visits, trading and gifts |
+| Chat messages, your seat and shadow (woman/man) in the seating area | Chat and seats |
+| Messages you report and your account ID | To review and stop abuse |
 
 - Other players see only your aquarium name, your tank and its value, and fish you list or give. They never see your Google name or email.
+- Chat messages are shown to other players with your aquarium name. Messages older than a day are removed the next time someone opens that chat. Reported messages are kept separately until reviewed. Chat runs through Google Firebase servers in Singapore.
 - Game progress is stored on Google Firebase servers in Seoul, South Korea. Sign-in data is handled by Firebase Authentication and may be processed on Google servers in other countries. Data is encrypted in transit.
 - There are no ads. We do not sell your data or use it for advertising.
 
@@ -75,8 +81,11 @@ Email aquatoctoc@gmail.com. Changes to this policy will be posted here.
 | Google 账号的邮箱、姓名、头像地址、账号编号 | 确认登录 |
 | 游戏记录（关卡、金币、鱼、装饰） | 换手机后继续游戏 |
 | 您取的市场名、鱼缸外观与价值、出售或赠送的鱼 | 排行、拜访、交易和礼物 |
+| 聊天内容、观众席的座位和剪影（女/男） | 聊天与观众席 |
+| 您举报的内容和您的账号编号 | 审核并制止不当言论 |
 
 - 其他玩家只能看到市场名、鱼缸外观与价值，以及您出售或赠送的鱼，看不到您的 Google 姓名和邮箱。
+- 聊天内容会与水族馆名称一起显示给其他玩家。超过一天的内容会在下次有人打开该聊天时删除。被举报的内容会另行保存至审核结束。聊天通过 Google Firebase 的新加坡服务器传输。
 - 游戏记录保存在 Google Firebase 的韩国首尔服务器。登录信息由 Firebase Authentication 处理，可能在其他国家的 Google 服务器上处理。传输过程经过加密。
 - 没有广告。我们不出售您的信息，也不用于广告。
 
@@ -103,8 +112,11 @@ Email aquatoctoc@gmail.com. Changes to this policy will be posted here.
 | Google アカウントのメールアドレス、名前、プロフィール画像のアドレス、アカウント番号 | ログインの確認 |
 | ゲームの記録（ステージ、お金、魚、飾り） | スマホを変えても続きから遊ぶため |
 | 自分でつけた市場の名前、水そうの見た目と価値、出品・プレゼントした魚 | ランキング、訪問、取引所、プレゼント |
+| チャットの文、かんらん席の席と影のすがた（女/男） | チャットとかんらん席 |
+| 通報した文と通報した人のアカウント番号 | 不適切な発言の確認と防止 |
 
 - ほかの人に見えるのは、市場の名前、水そうの見た目と価値、出品・プレゼントした魚だけです。Google の名前とメールアドレスは見えません。
+- チャットの文は水族館の名前といっしょにほかの人に見えます。1日を過ぎた文は、次にだれかがそのチャットを開いたときに消えます。通報された文は確認が終わるまで別に保管します。チャットは Google Firebase のシンガポールのサーバーを通ります。
 - ゲームの記録は Google Firebase の韓国・ソウルのサーバーに保管されます。ログイン情報は Firebase Authentication が扱い、ほかの国の Google サーバーで処理されることがあります。通信は暗号化されます。
 - 広告はありません。情報を売ったり、広告に使ったりしません。
 
