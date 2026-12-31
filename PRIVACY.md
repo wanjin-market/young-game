@@ -18,9 +18,9 @@
 |---|---|
 | 구글 계정의 메일 주소, 이름, 프로필 사진 주소, 계정 번호 | 로그인 확인 |
 | 게임 기록(진행한 판, 돈, 물고기, 꾸미기) | 휴대폰을 바꿔도 이어서 하기 |
-| 직접 지은 시장 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기 | 순위, 놀러 가기, 거래소, 선물 |
+| 직접 지은 수족관 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기 | 순위, 놀러 가기, 물고기 시장, 선물 |
 
-- 다른 사람에게는 시장 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기만 보여요. 구글 이름과 메일은 보이지 않아요.
+- 다른 사람에게는 수족관 이름, 수조 모습과 값어치, 내놓거나 선물한 물고기만 보여요. 구글 이름과 메일은 보이지 않아요.
 - 게임 기록은 구글 Firebase의 서울 서버에 보관돼요. 로그인 정보는 Firebase 로그인 서비스가 처리하며 한국 밖의 구글 서버에서 처리될 수 있어요. 주고받는 내용은 암호화돼요.
 - 광고가 없고, 정보를 팔거나 광고에 쓰지 않아요.
 
@@ -46,9 +46,9 @@ Your progress stays on your phone only. We do not collect your name or email. Wh
 |---|---|
 | Email address, name, profile picture address and account ID from your Google account | To confirm your sign-in |
 | Game progress (stages, coins, fish, decorations) | To continue on another phone |
-| The market name you choose, your tank's look and value, fish you list or give | Ranking, visits, trading and gifts |
+| The aquarium name you choose, your tank's look and value, fish you list or give | Ranking, visits, trading and gifts |
 
-- Other players see only your market name, your tank and its value, and fish you list or give. They never see your Google name or email.
+- Other players see only your aquarium name, your tank and its value, and fish you list or give. They never see your Google name or email.
 - Game progress is stored on Google Firebase servers in Seoul, South Korea. Sign-in data is handled by Firebase Authentication and may be processed on Google servers in other countries. Data is encrypted in transit.
 - There are no ads. We do not sell your data or use it for advertising.
 
